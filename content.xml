@@ -56,7 +56,7 @@
   </odeProperty>
   <odeProperty>
     <key>pp_modified</key>
-    <value>1798364011741</value>
+    <value>1798410692811</value>
   </odeProperty>
   <odeProperty>
     <key>pp_addExeLink</key>
@@ -187,7 +187,7 @@
 <p>reconnaître la fonction d’une évaluation à partir d’une situation de formation ; </p>
 </li>
 <li>
-<h3>choisir la fonction adaptée au moment et à la décision à prendre. </h3>
+<p>choisir la fonction adaptée au moment et à la décision à prendre. </p>
 </li>
 </ul>
 <h3><br /><span style="font-size: 14pt;">Mode d’emploi </span></h3>
@@ -196,7 +196,7 @@
 <p><img src="{{context_path}}/content/resources/frise-3-fonctions.png" title="les trois évaluations" width="1600" height="600" alt="il s'agit d'un tableau avec trois cases dans lesquelles il ya les 3 évaluations : dignostique, formatique, sommative " /></p>
 <p><br /></p>
 </div>]]></htmlView>
-          <jsonProperties><![CDATA[{"ideviceId":"idevice-1797847982839-p04du7xxj","textInfoDurationInput":"","textInfoDurationTextInput":"Durée","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Regroupement","textTextarea":"<h3><span style=\"font-size: 14pt;\">Pourquoi ce module ? </span></h3>\n<p>Vous évaluez vos apprenants tous les jours : un tour de table en début de session, une question posée pendant un exercice, une épreuve en fin de formation. Ces gestes n’ont pas la même <br />fonction. Les confondre, c’est risquer de noter trop tôt, ou de découvrir trop tard qu’un apprenant n’avait pas les prérequis. </p>\n<h3><br /><span style=\"font-size: 14pt;\">Objectifs </span></h3>\n<p>À la fin de ce module, vous serez capable de : </p>\n<ul>\n<li>\n<p>définir les trois fonctions de l’évaluation : diagnostique, formative et sommative ; </p>\n</li>\n<li>\n<p>reconnaître la fonction d’une évaluation à partir d’une situation de formation ; </p>\n</li>\n<li>\n<h3>choisir la fonction adaptée au moment et à la décision à prendre. </h3>\n</li>\n</ul>\n<h3><br /><span style=\"font-size: 14pt;\">Mode d’emploi </span></h3>\n<p>Durée : 20 minutes environ. Lisez la page « Les trois fonctions », découvrez un cas concret, puis entraînez-vous dans « Je m’entraîne ». Les activités ne sont pas notées : elles vous donnent un <br />retour immédiat.</p>\n<p><br /></p>\n<p><img src=\"{{context_path}}/content/resources/frise-3-fonctions.png\" title=\"les trois évaluations\" width=\"1600\" height=\"600\" alt=\"il s'agit d'un tableau avec trois cases dans lesquelles il ya les 3 évaluations : dignostique, formatique, sommative \" /></p>\n<p><br /></p>","textFeedbackInput":"Afficher le retour d'information","textFeedbackTextarea":""}]]></jsonProperties>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1797847982839-p04du7xxj","textInfoDurationInput":"","textInfoDurationTextInput":"Durée","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Regroupement","textTextarea":"<h3><span style=\"font-size: 14pt;\">Pourquoi ce module ? </span></h3>\n<p>Vous évaluez vos apprenants tous les jours : un tour de table en début de session, une question posée pendant un exercice, une épreuve en fin de formation. Ces gestes n’ont pas la même <br />fonction. Les confondre, c’est risquer de noter trop tôt, ou de découvrir trop tard qu’un apprenant n’avait pas les prérequis. </p>\n<h3><br /><span style=\"font-size: 14pt;\">Objectifs </span></h3>\n<p>À la fin de ce module, vous serez capable de : </p>\n<ul>\n<li>\n<p>définir les trois fonctions de l’évaluation : diagnostique, formative et sommative ; </p>\n</li>\n<li>\n<p>reconnaître la fonction d’une évaluation à partir d’une situation de formation ; </p>\n</li>\n<li>\n<p>choisir la fonction adaptée au moment et à la décision à prendre. </p>\n</li>\n</ul>\n<h3><br /><span style=\"font-size: 14pt;\">Mode d’emploi </span></h3>\n<p>Durée : 20 minutes environ. Lisez la page « Les trois fonctions », découvrez un cas concret, puis entraînez-vous dans « Je m’entraîne ». Les activités ne sont pas notées : elles vous donnent un <br />retour immédiat.</p>\n<p><br /></p>\n<p><img src=\"{{context_path}}/content/resources/frise-3-fonctions.png\" title=\"les trois évaluations\" width=\"1600\" height=\"600\" alt=\"il s'agit d'un tableau avec trois cases dans lesquelles il ya les 3 évaluations : dignostique, formatique, sommative \" /></p>\n<p><br /></p>","textFeedbackInput":"Afficher le retour d'information","textFeedbackTextarea":""}]]></jsonProperties>
           <odeComponentsOrder>0</odeComponentsOrder>
           <odeComponentsProperties>
             <odeComponentsProperty>
